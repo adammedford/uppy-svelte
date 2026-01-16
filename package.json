@@ -42,7 +42,7 @@
     "@uppy/status-bar": "^1.7.1",
     "rollup": "^1.20.0",
     "rollup-plugin-svelte": "^5.0.0",
-    "svelte": "^3.0.0",
+    "svelte": "^4.2.19",
     "svelte-check": "^0.1.58",
     "svelte-preprocess": "^4.0.8",
     "typescript": "^3.9.7"
